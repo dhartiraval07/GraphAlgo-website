@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <radialGradient id="og-blue" cx="18%" cy="22%" r="45%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="og-purple" cx="80%" cy="46%" r="46%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#050811" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="og-accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#60A5FA"/>
+      <stop offset="50%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#050811"/>
+  <rect width="1200" height="630" fill="url(#og-blue)"/>
+  <rect width="1200" height="630" fill="url(#og-purple)"/>
+  <g stroke="#1B2742" stroke-width="1" opacity="0.45">
+    <path d="M80 120H1120M80 220H1120M80 320H1120M80 420H1120M80 520H1120"/>
+    <path d="M180 60V570M380 60V570M580 60V570M780 60V570M980 60V570"/>
+  </g>
+  <g transform="translate(760, 145)" stroke-linecap="round">
+    <line x1="150" y1="20" x2="290" y2="120" stroke="#60A5FA" stroke-width="2.6" stroke-opacity="0.75"/>
+    <line x1="290" y1="120" x2="236" y2="285" stroke="#A78BFA" stroke-width="2.6" stroke-opacity="0.75"/>
+    <line x1="236" y1="285" x2="64" y2="285" stroke="#22D3EE" stroke-width="2.6" stroke-opacity="0.75"/>
+    <line x1="64" y1="285" x2="10" y2="120" stroke="#3B82F6" stroke-width="2.6" stroke-opacity="0.75"/>
+    <line x1="10" y1="120" x2="150" y2="20" stroke="#A78BFA" stroke-width="2.6" stroke-opacity="0.75"/>
+    <line x1="150" y1="95" x2="195" y2="232" stroke="#60A5FA" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="195" y1="232" x2="77" y2="147" stroke="#22D3EE" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="77" y1="147" x2="223" y2="147" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="223" y1="147" x2="105" y2="232" stroke="#3B82F6" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="105" y1="232" x2="150" y2="95" stroke="#22D3EE" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="150" y1="20" x2="150" y2="95" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="290" y1="120" x2="223" y2="147" stroke="#22D3EE" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="236" y1="285" x2="195" y2="232" stroke="#60A5FA" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="64" y1="285" x2="105" y2="232" stroke="#A78BFA" stroke-width="1.8" stroke-opacity="0.55"/>
+    <line x1="10" y1="120" x2="77" y2="147" stroke="#22D3EE" stroke-width="1.8" stroke-opacity="0.55"/>
+    <circle cx="150" cy="20" r="8" fill="#0A1020" stroke="#60A5FA" stroke-width="3"/>
+    <circle cx="290" cy="120" r="8" fill="#0A1020" stroke="#A78BFA" stroke-width="3"/>
+    <circle cx="236" cy="285" r="8" fill="#0A1020" stroke="#22D3EE" stroke-width="3"/>
+    <circle cx="64" cy="285" r="8" fill="#0A1020" stroke="#3B82F6" stroke-width="3"/>
+    <circle cx="10" cy="120" r="8" fill="#0A1020" stroke="#A78BFA" stroke-width="3"/>
+    <circle cx="150" cy="95" r="6.5" fill="#60A5FA"/>
+    <circle cx="223" cy="147" r="6.5" fill="#22D3EE"/>
+    <circle cx="195" cy="232" r="6.5" fill="#A78BFA"/>
+    <circle cx="105" cy="232" r="6.5" fill="#3B82F6"/>
+    <circle cx="77" cy="147" r="6.5" fill="#22D3EE"/>
+  </g>
+  <rect x="88" y="160" width="232" height="36" rx="18" fill="#101930" stroke="#1B2742"/>
+  <text x="110" y="183" font-family="ui-monospace, monospace" font-size="14" fill="#22D3EE">pip install graphalgo</text>
+  <text x="88" y="290" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="84" font-weight="700" letter-spacing="-0.04em" fill="#F0F4FC">Graph<tspan fill="url(#og-accent)">Algo</tspan></text>
+  <text x="88" y="352" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="500" fill="#93A4C3">Advanced Graph Theory Library for Python</text>
+  <text x="88" y="416" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" fill="#6B82A4">Independent stdlib-only Python library for graph algorithms,</text>
+  <text x="88" y="448" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="20" fill="#6B82A4">matrices, mathematical properties, and computational analysis.</text>
+  <text x="88" y="532" font-family="ui-monospace, monospace" font-size="15" fill="#A78BFA">Python >= 3.11   ·   MIT License   ·   Zero Core Runtime Dependencies</text>
+</svg>
